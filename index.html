@@ -1,0 +1,119 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1><i class="fa-solid fa-graduation-cap"></i> Student Course Management System</h1>
+
+<div class="dashboard">
+
+<div class="card">
+<h2 id="totalStudents">0</h2>
+<p>Total Students</p>
+</div>
+
+</div>
+
+<div class="form-container">
+
+<h2>Add Student</h2>
+
+<form id="studentForm">
+
+<input
+type="text"
+id="name"
+placeholder="Student Name"
+required>
+
+<input
+type="text"
+id="roll"
+placeholder="Roll Number"
+required>
+
+<input
+type="email"
+id="email"
+placeholder="Email"
+required>
+
+<input
+type="text"
+id="department"
+placeholder="Department"
+required>
+
+<select id="course" required>
+
+<option value="">Select Course</option>
+
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>Mechanical</option>
+<option>Civil</option>
+<option>AIML</option>
+
+</select>
+
+<button type="submit">
+<i class="fa-solid fa-plus"></i>
+Add Student
+</button>
+
+</form>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="🔍 Search Student by Name">
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Name</th>
+<th>Roll</th>
+<th>Email</th>
+<th>Department</th>
+<th>Course</th>
+<th>Actions</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentList">
+
+</tbody>
+
+</table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
